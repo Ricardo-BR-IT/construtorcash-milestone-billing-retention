@@ -1,0 +1,61 @@
+{
+  "schema_version": "4.0",
+  "slug": "construtorcash-milestone-billing-retention",
+  "name": "ConstrutorCash – Milestone Billing & Retention",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • Construction Milestone Billing & Retention Management",
+  "pitch_summary": "Recupere até R$ 12.000/mês em retenções e multas não pagas, encurtando o ciclo de caixa em 30 dias com apenas 2 cliques.",
+  "price_display": "R$ 79,90/mês",
+  "actions": [
+    "calculate_retention_release",
+    "simulate_late_fee",
+    "generate_pix_recovery_qr"
+  ],
+  "sample_payload": {
+    "contract_value": 150000,
+    "milestone_percent": 30,
+    "retention_percent": 5,
+    "days_late": 12,
+    "monthly_interest_rate": 1.0,
+    "late_fee_fixed_percent": 2.0,
+    "include_federal_tax": true
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/construtorcash-milestone-billing-retention/checkout.php?plan=Pro&amount=97.0&currency=brl",
+  "value_hook": "Veja em 10 s quanto dinheiro sua obra pode liberar hoje – sem login!",
+  "aha_metric_label": "Retenção Liberada / Mês",
+  "free_tier_limit": "5 simulações gratuitas/mês",
+  "paywall_trigger": "Ao gerar QR Pix de recuperação acima de R$ 500",
+  "pricing_anchor_roi": "R$ 79,90/mês paga por si só ao evitar 2 multas de R$ 200 e liberar R$ 1.200 de retenções",
+  "faq_items": [
+    {
+      "question": "Como calculo a retenção que devo liberar?",
+      "answer": "Informe o valor total do contrato, o percentual da retenção e o prazo de pagamento; o simulador aplica a multa de 2% + juros de 1% ao mês pro‑rata e mostra o valor líquido a liberar."
+    },
+    {
+      "question": "Posso usar o simulador sem conectar minha conta Asaas?",
+      "answer": "Sim. O demo funciona totalmente offline, usando apenas os dados que você preenche. A integração real só é necessária ao gerar o QR Pix."
+    },
+    {
+      "question": "O QR Pix gerado funciona para qualquer banco?",
+      "answer": "Sim. O código QR segue o padrão EMVCo BRCode CRC16‑CCITT, aceito por todos os bancos e carteiras digitais no Brasil."
+    }
+  ],
+  "seo_keywords": [
+    "cobrança obra por etapas",
+    "retenção de pagamento construção",
+    "multas atraso obra asaas",
+    "PIX recuperação retenção",
+    "calculadora de multa obra",
+    "gestão financeira empreiteiro"
+  ],
+  "whatsapp_share_text": "🚧 Testei o ConstrutorCash e descobri que posso liberar R$ 3.200 de retenção da obra em 10 s! Experimente agora e veja o seu resultado: https://flappstore.asaas.com/construtorcash",
+  "critic_score": 84,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 17,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 18
+  }
+}
